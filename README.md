@@ -32,23 +32,23 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-26 by Bermuda Customs Department — 14 rates. Updated 2026-11-26.</summary>
+<summary>Table as text: published 2026-12-03 by Bermuda Customs Department — 14 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | BMD | weekly | 0.6586 |
-| CAD | BMD | weekly | 0.7026 |
-| CHF | BMD | weekly | 1.1464 |
-| DKK | BMD | weekly | 0.1519 |
-| EUR | BMD | weekly | 1.0942 |
-| GBP | BMD | weekly | 1.3056 |
+| AUD | BMD | weekly | 0.6628 |
+| CAD | BMD | weekly | 0.7017 |
+| CHF | BMD | weekly | 1.1761 |
+| DKK | BMD | weekly | 0.1453 |
+| EUR | BMD | weekly | 1.0856 |
+| GBP | BMD | weekly | 1.3017 |
 | HKD | BMD | weekly | 0.1276 |
 | JMD | BMD | weekly | 0.0063 |
-| JPY | BMD | weekly | 0.0063 |
-| NOK | BMD | weekly | 0.1016 |
-| NZD | BMD | weekly | 0.546 |
-| SEK | BMD | weekly | 0.0973 |
-| SGD | BMD | weekly | 0.7741 |
+| JPY | BMD | weekly | 0.0062 |
+| NOK | BMD | weekly | 0.1015 |
+| NZD | BMD | weekly | 0.542 |
+| SEK | BMD | weekly | 0.0968 |
+| SGD | BMD | weekly | 0.7724 |
 | USD | BMD | weekly | 1 |
 
 </details>
